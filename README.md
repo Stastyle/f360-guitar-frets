@@ -244,4 +244,5 @@ scripts/make_icons.py            # icon generator (pure stdlib PNG writer)
 ## License
 
 [MIT](LICENSE). The `Fusion360Utilities` framework is by Patrick Rainsberry
-(MIT, from Fusion360AddinSkeleton).
+(MIT, from Fusion360AddinSkeleton); its notice is in
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

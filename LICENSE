@@ -19,10 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-The GuitarFrets/Fusion360Utilities/ directory is a verbatim copy of the
-command-framework helpers from Fusion360AddinSkeleton by Patrick Rainsberry
-(https://github.com/tapnair/Fusion360AddinSkeleton), used under its MIT
-license.
